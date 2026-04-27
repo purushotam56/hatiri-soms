@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "@heroui/styles"; 
+
+@theme {
+	--color-primary: #446657;
+	--color-secondary: #80807c;
+}

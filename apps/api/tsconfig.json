@@ -1,0 +1,25 @@
+{
+  "extends": "@adonisjs/tsconfig/tsconfig.app.json",
+  "include": [
+    "adonisrc.ts",
+    "app/**/*.ts",
+    "bin/**/*.ts",
+    "config/**/*.ts",
+    "database/**/*.ts",
+    "start/**/*.ts",
+    "tests/**/*.ts",
+    ".adonisjs/**/*.ts"
+  ],
+  "exclude": [
+    "build",
+    "node_modules"
+  ],
+  "compilerOptions": {
+    "rootDir": "./",
+    "jsx": "react",
+    "outDir": "./build",
+    "paths": {
+      "@generated/*": ["../.adonisjs/client/*"]
+    },
+  }
+}
